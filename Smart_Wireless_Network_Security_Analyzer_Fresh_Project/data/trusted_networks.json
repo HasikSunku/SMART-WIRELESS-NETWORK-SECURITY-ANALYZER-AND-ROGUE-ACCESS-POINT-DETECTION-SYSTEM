@@ -1,0 +1,27 @@
+[
+  {
+    "ssid": "Prasanth",
+    "bssid": "ee:7f:48:1d:7e:f1:",
+    "security": "Secured"
+  },
+  {
+    "ssid": "AMRITA-BLR-Connect",
+    "bssid": "10:f0:68:a9:46:b0:",
+    "security": "Secured"
+  },
+  {
+    "ssid": "Hasik",
+    "bssid": "6a:2a:c4:83:ad:d1:",
+    "security": "Secured"
+  },
+  {
+    "ssid": "mokshith",
+    "bssid": "6a:9c:c2:08:72:0a:",
+    "security": "Secured"
+  },
+  {
+    "ssid": "AMRITA-BLR-Connect",
+    "bssid": "f8:e7:1e:64:8f:88:",
+    "security": "Secured"
+  }
+]

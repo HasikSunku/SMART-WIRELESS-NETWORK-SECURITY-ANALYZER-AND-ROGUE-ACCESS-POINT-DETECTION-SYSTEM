@@ -1,0 +1,6 @@
+
+streamlit>=1.36
+pandas>=2.0
+pywifi>=1.1
+comtypes>=1.2
+scikit-learn>=1.3

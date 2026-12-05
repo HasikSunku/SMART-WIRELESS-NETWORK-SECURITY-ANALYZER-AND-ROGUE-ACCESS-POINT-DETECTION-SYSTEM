@@ -1,0 +1,186 @@
+[
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.16.173",
+    "severity": "Medium",
+    "evidence": "49 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.26.255",
+    "severity": "Medium",
+    "evidence": "114 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.20.203",
+    "severity": "Medium",
+    "evidence": "64 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.26.224",
+    "severity": "Medium",
+    "evidence": "57 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.1.33",
+    "severity": "Medium",
+    "evidence": "61 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.17.64",
+    "severity": "Medium",
+    "evidence": "47 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.4.149",
+    "severity": "Medium",
+    "evidence": "101 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.23.162",
+    "severity": "Medium",
+    "evidence": "64 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.1.57",
+    "severity": "Medium",
+    "evidence": "40 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.21.111",
+    "severity": "Medium",
+    "evidence": "51 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.1.210",
+    "severity": "Medium",
+    "evidence": "51 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.10.221",
+    "severity": "Medium",
+    "evidence": "81 DNS queries",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-02T19:01:35.427104+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.6.98",
+    "severity": "Medium",
+    "evidence": "108 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-04T14:42:45.780121+00:00"
+  },
+  {
+    "rule_id": "R-005 High traffic volume",
+    "source_ip": "98.70.194.71",
+    "severity": "Medium",
+    "evidence": "2000023 bytes/sec within a 5-second window",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-04T17:19:00.263933+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.13.57",
+    "severity": "Medium",
+    "evidence": "42 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-04T17:24:30.502072+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.6.98",
+    "severity": "Medium",
+    "evidence": "77 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-04T17:24:30.502072+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.6.98",
+    "severity": "Medium",
+    "evidence": "247 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-05T02:02:21.023777+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.24.91",
+    "severity": "Medium",
+    "evidence": "44 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-05T02:02:21.023777+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.24.91",
+    "severity": "Medium",
+    "evidence": "44 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-05T02:09:43.572347+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.3.113",
+    "severity": "Medium",
+    "evidence": "50 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-05T02:09:43.572347+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.6.98",
+    "severity": "Medium",
+    "evidence": "186 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-05T02:09:43.572347+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.10.137",
+    "severity": "Medium",
+    "evidence": "55 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-05T05:18:05.244095+00:00"
+  },
+  {
+    "rule_id": "R-003 DNS request burst",
+    "source_ip": "172.29.10.142",
+    "severity": "Medium",
+    "evidence": "58 DNS queries within 10 seconds",
+    "note": "Heuristic indicator; investigate and validate.",
+    "recorded_at": "2026-12-05T05:18:05.244095+00:00"
+  }
+]
